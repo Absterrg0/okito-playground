@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@okito/core':
-        specifier: ^0.3.2
-        version: 0.3.2(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
+        specifier: ^0.3.3
+        version: 0.3.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
       next:
         specifier: 15.5.4
         version: 15.5.4(react-dom@19.1.0(react@19.1.0))(react@19.1.0)
@@ -346,8 +346,8 @@ packages:
     resolution: {integrity: sha512-nn5ozdjYQpUCZlWGuxcJY/KpxkWQs4DcbMCmKojjyrYDEAGy4Ce19NN4v5MduafTwJlbKc99UA8YhSVqq9yPZA==}
     engines: {node: '>=12.4.0'}
 
-  '@okito/core@0.3.2':
-    resolution: {integrity: sha512-JdAkEYf13zQPX/sSWrwfDzkttLw3PgQpk4h5QLnbplsikANE08pLjjZgTyTCWGPeFN4Kil8qTqMEOiF01oNpbw==}
+  '@okito/core@0.3.3':
+    resolution: {integrity: sha512-Fr3Ybvp9FsYo4FTLUxn0W9bZM+XSvq7wsZh+aX9gmnAdeXWdUmjBw43tFxtPZ9KuoDkSkeyKvWIvnSD+6CsMkg==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -2096,7 +2096,7 @@ snapshots:
 
   '@nolyfill/is-core-module@1.0.39': {}
 
-  '@okito/core@0.3.2(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
+  '@okito/core@0.3.3(react-dom@19.1.0(react@19.1.0))(react@19.1.0)':
     dependencies:
       axios: 1.12.2
       react: 19.1.0

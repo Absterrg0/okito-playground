@@ -80,7 +80,7 @@ export default function Home() {
         {/* Links Section */}
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="https://docs.okito.dev"
+            href="https://docs.okito.dev/payments"
             target="_blank"
             rel="noopener noreferrer"
             className="subtle-button inline-flex items-center px-6 py-3 text-sm font-medium hover:scale-105 transition-all duration-300"
