@@ -64,8 +64,8 @@ export default function Home() {
           <div className="flex justify-center">
             <BuyButton
               config={{
-                backendUrl: "http://localhost:3000/api/okito",
-                callbackUrl: "http://localhost:3000/checkout",
+                backendUrl: "https://playground.okito.dev/api/okito",
+                callbackUrl: "https://playground.okito.dev/checkout",
                 products: [
                   { name: "Test Product", price: 0.1 },
                 ],
@@ -80,7 +80,7 @@ export default function Home() {
         {/* Links Section */}
         <div className="flex flex-col sm:flex-row gap-4">
           <a
-            href="https://docs.okito.dev/payments"
+            href="https://docs.okito.dev/core"
             target="_blank"
             rel="noopener noreferrer"
             className="subtle-button inline-flex items-center px-6 py-3 text-sm font-medium hover:scale-105 transition-all duration-300"
