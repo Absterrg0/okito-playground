@@ -64,8 +64,8 @@ export default function Home() {
           <div className="flex justify-center">
             <BuyButton
               config={{
-                backendUrl: "https://playground.okito.dev/api/okito",
-                callbackUrl: "https://playground.okito.dev/checkout",
+                backendUrl: "http://localhost:3000/api/okito",
+                callbackUrl: "http://localhost:3000/checkout",
                 products: [
                   { name: "Test Product", price: 0.1 },
                 ],
